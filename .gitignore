@@ -5,3 +5,6 @@ zig-out/
 
 # Moving AI Files
 resources
+
+# Miscellaneous
+.DS_Store
