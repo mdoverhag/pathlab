@@ -9,10 +9,16 @@ A simple project to learn Zig and systems-level programming. Parses StarCraft 1 
 - [ ] Solve with simple A*
 - [ ] Create bench for one/many maps
 - [ ] Solve with JPS (Jump Point Search)
-- [ ] Improve data layouts? SIMD? ML?
+- [ ] Improve: Heuristics? Data Layouts? SIMD? ML?
 
 ## Setup
 
+Download maps and scenarios:
+```
+./scripts/download-sc1.sh
+```
+
+Build:
 ```
 zig build
 ```
